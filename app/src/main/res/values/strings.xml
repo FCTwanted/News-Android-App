@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">P3_alten_felixcorraltejero</string>
+    <string name="item_news__image__description">Imagen destacada</string>
+    <string name="item_news__thumbnail_description">Miniatura noticia</string>
+    <string name="bottom_bar__icon_news_description">News</string>
+    <string name="bottom_bar__icon_interests_description">Interests</string>
+    <string name="news_list__no_coincidence_text">No hay coincidencias</string>
+    <string name="top_bar__header_text">News App</string>
+    <string name="top_bar__search_icon_description">Search</string>
+    <string name="top_bar__search_news_placeholder">Buscar noticias...</string>
+    <string name="news_detail__image_desc">Imagen de la noticia</string>
+    <string name="news_detail__interests_related">Intereses relacionados</string>
+    <string name="news_detail__author_img">Imagen del autor</string>
+    <string name="interests__title">Mis intereses</string>
+    <string name="interests__empty">No hay intereses disponibles</string>
+    <string name="news_list__detail_header">Published in News App</string>
+    <string name="back">Volver</string>
+    <string name="apply">Aplicar</string>
+</resources>
